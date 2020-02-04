@@ -1,0 +1,9 @@
+This is a guide to using the prettypass python method listed under the finished-builds folder. This function is for the sole purpose of creating a secure and visually pleasing password field for the console. So, here's a rundown of its functions.
+
+To start the method is ``passField(text, opt='0')``. Where passField is the method, text is a string, and opt accepts 1 or 0 (and yes I realize this is basically a bool shhh).
+
+So if I were to have ``passField('Password: ', '0')`` it would output, ``Password: `` and if the user entered a string it would look like this ``Password: ****  // Input: test``.
+
+The opts are where things start to get a bit confusing. So opt 0 prints \r on the end instead of \n allowing for the next text printed to console to overwrite it. However, using opt 1 makes a newline. You should mess around with this and choose whichever suits your project better.
+
+Finally, the method returns the password sha244 hashed as a string. The method also cleans all of its variables so no trace of the original password is left.
